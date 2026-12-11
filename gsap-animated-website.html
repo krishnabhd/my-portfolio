@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A simple portfolio starter for a beginner front-end developer." />
+  <meta name="theme-color" content="#f4f1e9" />
+  <title>Krishna Bhadauriya — Web Developer Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    :root { color-scheme: light; }
+    body { background:#f4f1e9; color:#25251f; font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    ::selection { background:#d9f278; color:#25251f; }
+    .display { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-spacing:-.065em; }
+    .paper-grid { background-image:linear-gradient(rgba(37,37,31,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(37,37,31,.035) 1px,transparent 1px); background-size:28px 28px; }
+    .reveal { opacity:0; transform:translateY(18px); }
+    .project-card { opacity:0; transform:translateY(18px); }
+    .cursor-dot { width:8px;height:8px;border-radius:50%;background:#25251f; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto!important; } *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
+  </style>
+</head>
+<body class="antialiased">
+  <header class="mx-auto flex max-w-5xl items-center justify-between px-5 py-6 sm:px-8">
+    <a href="#home" class="text-sm font-semibold tracking-tight">KRISHNA BHADAURIYA<span class="ml-1 text-lime-700">.</span></a>
+    <nav class="flex gap-3 text-xs text-stone-600 sm:gap-8 sm:text-sm" aria-label="Main navigation">
+      <a class="hover:text-black" href="#work">Work</a>
+      <a class="hover:text-black" href="#about">About</a>
+      <a class="hover:text-black" href="#motion-lab">Motion lab</a>
+      <a class="hover:text-black" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home" class="mx-auto max-w-5xl px-5 sm:px-8">
+    <section class="paper-grid relative overflow-hidden rounded-[2rem] border border-stone-300/80 px-6 py-14 sm:px-12 sm:py-20">
+      <div class="hero-copy relative z-10 max-w-3xl">
+        <p class="hero-bit mb-6 inline-flex items-center gap-2 rounded-full border border-stone-400/70 bg-[#f4f1e9]/80 px-3 py-1.5 text-xs text-stone-600"><span class="size-2 rounded-full bg-lime-600"></span>B.Tech student · Ghaziabad</p>
+        <h1 class="hero-bit display text-6xl leading-[.94] sm:text-8xl">Hi, I’m <span class="italic ">Krishna Bhadauriya.</span></h1>
+        <p class="hero-bit mt-7 max-w-xl text-base leading-7 text-stone-600 sm:text-lg">I am a third-year B.Tech student from Ghaziabad. I enjoy building useful things for students and exploring how animation can make a website feel more interactive.</p>
+        <div class="hero-bit mt-8 flex flex-wrap items-center gap-4">
+          <a href="#work" class="rounded-full bg-stone-900 px-5 py-3 text-sm font-medium text-white transition hover:bg-lime-700">See my projects <span class="ml-2">↓</span></a>
+          <a href="#about" class="text-sm text-stone-600 underline decoration-stone-400 underline-offset-4 hover:text-black">About me</a>
+        </div>
+      </div>
+      <div class="scribble absolute -bottom-12 -right-4 select-none text-[13rem] leading-none text-lime-500/50 sm:-right-2 sm:text-[18rem]" aria-hidden="true">✳</div>
+      <div class="absolute bottom-6 right-7 hidden -rotate-6 rounded-lg border border-stone-400 bg-[#f4f1e9] px-3 py-2 font-mono text-[10px] text-stone-500 sm:block">currently learning: timelines()</div>
+    </section>
+
+    <section class="reveal grid gap-8 border-b border-stone-300 py-12 sm:grid-cols-[1fr_2fr] sm:py-16">
+      <p class="text-xs font-semibold uppercase tracking-[.18em] text-stone-500">A quick intro</p>
+      <div><p class="max-w-2xl text-xl leading-8 sm:text-2xl">I am a third-year B.Tech student from Ghaziabad. I am interested in building web apps that solve everyday problems, especially for students and local communities.</p><p class="mt-4 max-w-2xl text-sm leading-7 text-stone-600">I learn best by turning ideas into working pages. These projects came from problems students and people in our local area run into.</p></div>
+    </section>
+
+    <section id="work" class="py-14 sm:py-20">
+      <div class="reveal mb-8 flex items-end justify-between gap-4"><div><p class="text-xs font-semibold uppercase tracking-[.18em] text-stone-500">Campus projects</p><h2 class="display mt-3 text-5xl sm:text-6xl">A couple of projects</h2></div><span class="hidden font-mono text-xs text-stone-500 sm:block">(project summaries)</span></div>
+      <div class="grid gap-4 md:grid-cols-2">
+        <article class="project-card group rounded-2xl border border-stone-300 bg-[#ebe8df] p-5 transition hover:-translate-y-1 hover:border-stone-500 sm:p-7">
+          <div class="paper-grid mb-6 grid aspect-[1.65] place-items-center overflow-hidden rounded-xl border border-stone-300"><div class="demo-shape relative grid h-28 w-48 grid-cols-3 gap-2 rounded-xl bg-lime-200 p-3 shadow-sm"><span class="grid place-items-center rounded border border-stone-700/40 font-mono text-sm text-stone-800">P</span><span class="grid place-items-center rounded border border-stone-700/40 font-mono text-sm text-stone-800">P</span><span class="grid place-items-center rounded border border-stone-700/40 font-mono text-sm text-stone-800">P</span><span class="col-span-3 self-center text-center font-mono text-[10px] uppercase tracking-widest text-stone-600">space available</span></div></div>
+          <div class="flex items-center justify-between gap-3"><div><p class="font-mono text-[10px] uppercase tracking-widest text-stone-500">Campus project / 01</p><h3 class="mt-2 text-xl font-semibold">Parking Management System</h3></div><span class="rounded-full border border-stone-300 px-2.5 py-1 font-mono text-[10px] text-stone-500">concept</span></div>
+          <p class="mt-3 text-sm leading-6 text-stone-600">A platform concept where local residents can offer unused land as lower-cost parking. It aims to make underused spaces useful, give owners a way to earn, and offer drivers a more affordable option.</p>
+          <p class="mt-4 font-mono text-xs text-stone-500">Parking access · Local residents · Affordable rates</p>
+        </article>
+        <article class="project-card group rounded-2xl border border-stone-300 bg-[#ebe8df] p-5 transition hover:-translate-y-1 hover:border-stone-500 sm:p-7">
+          <div class="paper-grid mb-6 grid aspect-[1.65] place-items-center overflow-hidden rounded-xl border border-stone-300"><div class="recipe-note -rotate-3 rounded-xl border border-stone-300 bg-[#f8f5ed] p-4 shadow-md"><div class="font-mono text-[10px] uppercase tracking-widest text-stone-500">Campus Connect</div><div class="mt-3 grid grid-cols-3 gap-2 text-center text-[10px]"><span class="rounded bg-orange-200 px-2 py-3">Buy</span><span class="rounded bg-lime-200 px-2 py-3">Sell</span><span class="rounded bg-sky-200 px-2 py-3">Notes</span></div><div class="mt-2 rounded bg-stone-200 px-2 py-2 text-center text-[10px] text-stone-600">Peer tutoring</div></div></div>
+          <div class="flex items-center justify-between gap-3"><div><p class="font-mono text-[10px] uppercase tracking-widest text-stone-500">Campus project / 02</p><h3 class="mt-2 text-xl font-semibold">Campus Connect</h3></div><span class="rounded-full border border-stone-300 px-2.5 py-1 font-mono text-[10px] text-stone-500">concept</span></div>
+          <p class="mt-3 text-sm leading-6 text-stone-600">A campus platform where students can connect, buy and sell used items, find notes from senior students, and look for peer tutoring alongside other student-focused sections.</p>
+          <p class="mt-4 font-mono text-xs text-stone-500">Student community · Marketplace · Notes · Peer tutoring</p>
+        </article>
+      </div>
+      <p class="reveal mt-5 text-xs leading-5 text-stone-500">Project summaries only for now; demo links and screenshots are not available yet.</p>
+    </section>
+
+    <section id="motion-lab" class="mb-14 overflow-hidden rounded-[2rem] bg-[#20221d] px-6 py-9 text-[#f4f1e9] sm:mb-20 sm:px-10 sm:py-12">
+      <div class="grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:items-end">
+        <div class="reveal"><p class="text-xs font-semibold uppercase tracking-[.18em] text-lime-300">A tiny interactive demo</p><h2 class="display mt-3 text-5xl sm:text-6xl">Motion lab</h2><p class="mt-4 max-w-md text-sm leading-6 text-stone-300">I made this little object travel across the track, change color, and spin. Scroll the page to watch it respond, or use the controls to play with the timeline.</p></div>
+        <div class="motion-demo rounded-2xl border border-white/15 bg-black/15 p-5 sm:p-7">
+          <div class="mb-5 flex items-center justify-between gap-4"><span class="font-mono text-xs text-stone-300">timeline <span class="text-lime-300">/ playground</span></span><span id="motion-status" class="font-mono text-xs text-stone-400">ready</span></div>
+          <div class="motion-track relative h-28 overflow-hidden rounded-xl border border-dashed border-white/20 bg-white/[.03]">
+            <div class="absolute inset-x-5 top-1/2 h-px -translate-y-1/2 bg-white/15"></div>
+            <span class="absolute left-5 top-1/2 size-3 -translate-y-1/2 rounded-full border border-white/40"></span><span class="absolute right-5 top-1/2 size-3 -translate-y-1/2 rounded-full border border-white/40"></span>
+            <div class="motion-ball absolute left-5 top-1/2 grid size-12 -translate-y-1/2 place-items-center rounded-[15px] bg-lime-300 text-stone-900 shadow-[0_0_28px_rgba(190,242,108,.25)]"><span class="text-xl">✳</span></div>
+          </div>
+          <div class="mt-5 flex flex-wrap items-center justify-between gap-4"><div class="flex gap-2"><button id="motion-play" class="rounded-full bg-lime-300 px-4 py-2 text-xs font-semibold text-stone-900 transition hover:bg-lime-200">Play</button><button id="motion-pause" class="rounded-full border border-white/20 px-4 py-2 text-xs transition hover:bg-white/10">Pause</button><button id="motion-restart" class="rounded-full border border-white/20 px-4 py-2 text-xs transition hover:bg-white/10">Replay</button></div><div class="font-mono text-xs text-stone-400"><span id="motion-progress">0</span>% complete</div></div>
+        </div>
+      </div>
+      <div class="mt-8 flex items-center gap-3 border-t border-white/10 pt-5 text-xs text-stone-400"><span class="grid size-6 place-items-center rounded-full border border-lime-300/60 text-lime-300">i</span> Try changing the timeline’s <code class="rounded bg-white/10 px-1.5 py-1 text-lime-200">x</code>, <code class="rounded bg-white/10 px-1.5 py-1 text-lime-200">rotation</code>, and <code class="rounded bg-white/10 px-1.5 py-1 text-lime-200">ease</code> values in the script.</div>
+    </section>
+    <section id="about" class="reveal mb-14 grid gap-8 rounded-2xl bg-stone-900 p-6 text-stone-100 sm:mb-20 sm:grid-cols-[.7fr_1.3fr] sm:p-10">
+      <div><p class="text-xs font-semibold uppercase tracking-[.18em] text-lime-300">A little more</p><h2 class="display mt-3 text-5xl">About me</h2></div>
+      <div><p class="text-base leading-7 text-stone-300">I am a third-year B.Tech student from Ghaziabad. I am interested in frontend development and currently learning backend development.</p><div class="mt-6 flex flex-wrap gap-2"><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">HTML & CSS</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">JavaScript</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">Tailwind CSS</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">GSAP</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">React</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">Node.js</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">MongoDB</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">TypeScript</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">C</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">Java</span><span class="rounded-full border border-white/20 px-3 py-1.5 text-xs">Python</span></div><p class="mt-6 text-xs text-stone-400">These are the technologies I have worked with. I am still learning backend development.</p></div>
+    </section>
+
+    <section id="contact" class="reveal mb-10 flex flex-col gap-5 border-t border-stone-300 py-10 sm:flex-row sm:items-end sm:justify-between sm:py-14">
+      <div><p class="text-xs font-semibold uppercase tracking-[.18em] text-stone-500">Say hello</p><h2 class="display mt-3 text-5xl sm:text-6xl">What are you making?</h2><p class="mt-4 text-sm text-stone-600">Feel free to reach out or find me on GitHub and LinkedIn.</p></div>
+      <div class="flex flex-wrap gap-3"><a class="inline-flex w-fit items-center gap-2 rounded-full border border-stone-400 px-5 py-3 text-sm transition hover:bg-stone-900 hover:text-white" href="mailto:krishnabhd086@gmail.com">Email <span>↗</span></a><a class="inline-flex w-fit items-center gap-2 rounded-full border border-stone-400 px-5 py-3 text-sm transition hover:bg-stone-900 hover:text-white" href="https://github.com/krishnabhd" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a class="inline-flex w-fit items-center gap-2 rounded-full border border-stone-400 px-5 py-3 text-sm transition hover:bg-stone-900 hover:text-white" href="https://www.linkedin.com/in/krishnabhadauriya" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="border-t border-stone-300"><div class="mx-auto flex max-w-5xl flex-col gap-2 px-5 py-6 text-xs text-stone-500 sm:flex-row sm:items-center sm:justify-between sm:px-8"><span>© <span id="year"></span> Krishna Bhadauriya</span><span>Made while learning. Built with Tailwind CSS + GSAP.</span><a href="#home" class="hover:text-black">Back to top ↑</a></div></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+    document.querySelector("#year").textContent = new Date().getFullYear();
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (reduceMotion) {
+      gsap.set(".hero-bit, .reveal, .project-card", { clearProps: "all" });
+    } else {
+      const intro = gsap.timeline({ defaults: { ease: "power2.out" } });
+      intro.from(".hero-bit", { y: 18, opacity: 0, duration: 0.65, stagger: 0.12 })
+        .from(".scribble", { rotation: -35, scale: 0.75, opacity: 0, duration: 0.7, ease: "back.out(1.5)" }, "-=0.45")
+        .from(".demo-shape", { rotation: -35, scale: 0.65, duration: 0.7, ease: "back.out(1.7)" }, "-=0.35");
+
+      gsap.utils.toArray(".reveal").forEach((element) => {
+        gsap.to(element, { y: 0, opacity: 1, duration: 0.6, ease: "power2.out", scrollTrigger: { trigger: element, start: "top 88%", once: true } });
+      });
+      gsap.to(".project-card", { y: 0, opacity: 1, duration: 0.65, stagger: 0.15, ease: "power2.out", scrollTrigger: { trigger: ".project-card", start: "top 88%", once: true } });
+      gsap.to(".demo-shape", { y: -7, duration: 1.8, repeat: -1, yoyo: true, ease: "sine.inOut" });
+      // A real, controllable timeline for experimenting with GSAP.
+      const track = document.querySelector(".motion-track");
+      const ball = document.querySelector(".motion-ball");
+      const progressLabel = document.querySelector("#motion-progress");
+      const statusLabel = document.querySelector("#motion-status");
+      const motionTl = gsap.timeline({
+        paused: true,
+        defaults: { ease: "power2.inOut" },
+        onUpdate: () => { progressLabel.textContent = Math.round(motionTl.progress() * 100); },
+        onStart: () => { statusLabel.textContent = "moving"; },
+        onComplete: () => { statusLabel.textContent = "finished"; },
+        onReverseComplete: () => { statusLabel.textContent = "ready"; }
+      });
+      motionTl.to(ball, { x: () => track.clientWidth - ball.offsetLeft - ball.offsetWidth - 20, rotation: 180, duration: 1.3 })
+        .to(ball, { backgroundColor: "#fb923c", rotation: 360, scale: 1.2, duration: 0.6 })
+        .to(ball, { scale: 1, duration: 0.25 });
+      document.querySelector("#motion-play").addEventListener("click", () => motionTl.progress() === 1 ? motionTl.restart() : motionTl.play());
+      document.querySelector("#motion-pause").addEventListener("click", () => { motionTl.pause(); statusLabel.textContent = "paused"; });
+      document.querySelector("#motion-restart").addEventListener("click", () => { motionTl.restart(); });
+      window.addEventListener("resize", () => { if (!motionTl.isActive()) motionTl.invalidate(); });
+
+      // As the demo section scrolls into view, draw its track and start the timeline.
+      ScrollTrigger.create({
+        trigger: ".motion-demo",
+        start: "top 78%",
+        once: true,
+        onEnter: () => motionTl.play()
+      });
+    }
+  </script>
+</body>
+</html>
